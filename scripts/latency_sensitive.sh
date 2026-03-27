@@ -10,10 +10,10 @@ fi
 mkdir -p ./results/latency-sensitive/with-static-timing
 ls ./benchmarks/polybench/*.fuse | \
     parallel --bar $parallelism \
-             "fud e -q {} --to vcd_json -s verilog.data '{}.data' | jq '{\"latency\":.TOP.main.clk | add}' > results/latency-sensitive/with-static-timing/{/.}.json"
+             "fud e -q {} --to vcd_json -s verilog.data '{}.data' | jq '{\"latency\":.toplevel.main.clk | add}' > results/latency-sensitive/with-static-timing/{/.}.json"
 
 # static timing disabled (9 minutes)
 mkdir -p ./results/latency-sensitive/no-static-timing
 ls ./benchmarks/polybench/*.fuse | \
     parallel --bar $parallelism \
-             "fud e -q {} --to vcd_json -s futil.flags '-d static-timing' -s verilog.data '{}.data' | jq '{\"latency\":.TOP.main.clk | add}' > results/latency-sensitive/no-static-timing/{/.}.json"
+             "fud e -q {} --to vcd_json -s calyx.flags '-d static-promotion' -s verilog.data '{}.data' | jq '{\"latency\":.toplevel.main.clk | add}' > results/latency-sensitive/no-static-timing/{/.}.json"

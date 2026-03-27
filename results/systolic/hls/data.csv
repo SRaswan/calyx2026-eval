@@ -1,11 +1,4 @@
 benchmark,type,key,value
-gemm2,systolic-hls,total_lut,848
-gemm2,systolic-hls,instance_lut,40
-gemm2,systolic-hls,lut,808
-gemm2,systolic-hls,dsp,12
-gemm2,systolic-hls,avg_latency,62
-gemm2,systolic-hls,best_latency,62
-gemm2,systolic-hls,worst_latency,62
 gemm6,systolic-hls,total_lut,4949
 gemm6,systolic-hls,instance_lut,40
 gemm6,systolic-hls,lut,4909
@@ -27,3 +20,10 @@ gemm4,systolic-hls,dsp,48
 gemm4,systolic-hls,avg_latency,322
 gemm4,systolic-hls,best_latency,322
 gemm4,systolic-hls,worst_latency,322
+gemm2,systolic-hls,total_lut,848
+gemm2,systolic-hls,instance_lut,40
+gemm2,systolic-hls,lut,808
+gemm2,systolic-hls,dsp,12
+gemm2,systolic-hls,avg_latency,62
+gemm2,systolic-hls,best_latency,62
+gemm2,systolic-hls,worst_latency,62

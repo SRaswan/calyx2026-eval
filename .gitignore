@@ -12,3 +12,4 @@ futil-artifact/Xilinx_Unified_2019.2_1106_2127_Lin64.bin
 results/*-files
 
 __pycache__
+.DS_Store

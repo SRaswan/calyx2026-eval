@@ -1,5 +1,5 @@
 benchmark,type,key,value
-gemm2,systolic-futil-no-static,latency,64
-gemm6,systolic-futil-no-static,latency,272
-gemm8,systolic-futil-no-static,latency,404
-gemm4,systolic-futil-no-static,latency,160
+gemm6,systolic-futil-no-static,latency,24
+gemm8,systolic-futil-no-static,latency,30
+gemm4,systolic-futil-no-static,latency,18
+gemm2,systolic-futil-no-static,latency,12
